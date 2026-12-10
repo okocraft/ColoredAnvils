@@ -28,3 +28,9 @@ hs_err_pid*
 
 # Build Files
 target/
+### Gradle ###
+.gradle
+**/build/
+!src/**/build/
+!gradle-wrapper.jar
+/run

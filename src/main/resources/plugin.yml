@@ -1,5 +1,5 @@
 name: ColoredAnvils
-version: ${project.version}
+version: ${projectVersion}
 main: me.flamingkatana.mc.plugins.coloredanvils.ColoredAnvils
 api-version: 1.17
 authors: [ Flaming_Katana ]
